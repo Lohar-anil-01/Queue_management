@@ -18,7 +18,8 @@ export default function QueueForm ({onAdd}) {
         <form className="queue-form" onSubmit={handleSubmit}>
             <h2>Add to queue</h2>
             <div className="form-group">
-                <input 
+                <input
+                    placeholder="Enter Name"
                     value={name}
                     onChange = {(e) => setName(e.target.value)}
                     type="text"
